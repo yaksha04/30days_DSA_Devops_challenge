@@ -61,3 +61,54 @@ The material here was added between April and August 2026. The files are organiz
 | **Cloud and networking** | [Amazon S3](S3.md) · [AWS Lambda](devops/lambda.md) · [Networking for DevOps](devops/networking_for_devops.md) · [NGINX](devops/NGINX.md) · [Cloud availability and fault tolerance](devops/security_cloud.md) |
 | **Monitoring and reliability** | [Amazon CloudWatch](devops/cloud_watch.md) · [DORA metrics](devops/DORA_metrics.md) · [SLA, SLO and alerting](devops/slo+sli+sla.md) · [Benchmarking](devops/Benchmarking.md) |
 | **Interview preparation** | [Vagrant and Docker](devops/interview_ques.md) · [Linux and Git](devops/interview_questions_prep1.md) |
+
+## Repository structure
+
+```text
+30days_DSA_Devops_challenge/
+├── DSA/
+│   ├── *.py                 # Array, string, math, and other solutions
+│   ├── *.md                 # Notes and one additional solution
+│   ├── LINKEDLIST/          # Linked list problems
+│   ├── searching/           # Linear and binary search
+│   ├── sorting/             # Sorting and merging
+│   └── stack/               # Stack implementations and problems
+├── devops/                  # DevOps and cloud notes
+├── S3.md                    # Amazon S3 notes
+├── aws_cloud_formation.md   # AWS CloudFormation notes
+├── defangipaddr.py          # Additional DSA solutions
+├── productexceptself.py
+├── timetosellstockpart2.py
+├── product_sum.md
+└── README.md
+```
+
+## Running the code
+
+Clone the repository and run the commands below from its root. Only Python 3 is required; the solutions use no third-party packages.
+
+```bash
+git clone https://github.com/yaksha04/30days_DSA_Devops_challenge.git
+cd 30days_DSA_Devops_challenge
+
+python3 DSA/maximum_subarray.py
+python3 DSA/stack/basics.py
+python3 DSA/stack/valid_paranthesis.py
+```
+
+Most solutions define a `Solution` class for LeetCode, where types such as `List` are already available. To try one locally, provide those types and call the method yourself:
+
+```bash
+python3 - <<'PY'
+from pathlib import Path
+from typing import List, Optional
+
+scope = {"List": List, "Optional": Optional}
+exec(Path("DSA/containsduplicate.py").read_text(), scope)
+print(scope["Solution"]().containsDuplicate([1, 2, 3, 1]))  # True
+PY
+```
+
+The [linked list solutions](DSA/LINKEDLIST/) also need a `ListNode` definition, shown as a comment at the top of those files. [DSA/LINKEDLIST/leetcode61](DSA/LINKEDLIST/leetcode61) is a Python file without an extension.
+
+The DevOps section contains Markdown notes. Bash, Docker, Terraform, and other tool commands appear as examples inside those notes.
