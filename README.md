@@ -20,3 +20,32 @@ The material here was added between April and August 2026. The files are organiz
 | DSA solutions and implementations | 61 |
 | Python and DSA notes | 4 |
 | DevOps and cloud notes | 36 |
+
+## DSA
+
+**Notes:** [Python basics](DSA/python_basics.md) · [Strings and functions](DSA/string_functions.md) · [Array basics](DSA/array_basics.md) · [Searching](DSA/searching.md)
+
+| Topic | Focus |
+| --- | --- |
+| Arrays and two pointers | In-place updates, rotation, subarrays, prefix sums |
+| Hashing and strings | Sets, dictionaries, anagrams, sliding windows |
+| [Searching](DSA/searching/) and [sorting](DSA/sorting/) | Linear search, binary search, sorting algorithms, merging |
+| Math and dynamic programming | Recursion, number properties, iterative dynamic programming |
+| [Linked lists](DSA/LINKEDLIST/) | Traversal, reversal, deletion, cycle detection |
+| [Stacks](DSA/stack/) | Array and linked-list implementations, balanced parentheses |
+
+<details>
+<summary>Browse DSA solutions</summary>
+
+**Arrays and two pointers** — [Rotate array by k](DSA/array_rotation_by_k.py) · [Reverse array](DSA/reverse_array.py) · [Running sum](DSA/runningsum.py) · [Two sum with two pointers](DSA/two_pointers.py) · [Two sum in a sorted array](DSA/2suminsortedarray.py) · [3Sum](DSA/3sum.py) · [Remove duplicates from sorted array](DSA/removeduplicatesinsortedarray.py) · [Remove duplicates II](DSA/Remove_Duplicates_from_Sorted_Array_II.py) · [Move zeroes](DSA/moves_zero.py) · [Sort array by parity](DSA/sortarraybyparity.py) · [Sort array by parity (second version)](DSA/searching/sortbyparity.py) · [Maximum subarray](DSA/maximum_subarray.py) · [Maximum subarray (LeetCode version)](DSA/maximumsubarray.py) · [Best time to buy and sell stock](DSA/besttimetosellstocks.py) · [Best time to buy and sell stock II](timetosellstockpart2.py) · [Product of array except self](productexceptself.py) · [Majority element](DSA/majorityelement.py) · [Missing number](DSA/missing_number.py) · [Kids with the greatest number of candies](DSA/kidsWithCandies.py) · [Numbers smaller than the current number](DSA/smallerNumbersThanCurrent.md) · [Fizz Buzz](DSA/leetcode_412.py)
+
+**Hashing and strings** — [Contains duplicate](DSA/containsduplicate.py) · [Intersection of two arrays](DSA/intersectionofarray.py) · [First unique character](DSA/firstuniquecharinstring.py) · [Group anagrams](DSA/groupanagram.py) · [Longest substring without repeating characters](DSA/lengthOfLongestSubstring.py) · [Length of last word](DSA/lengthoflastword.py) · [Reverse words in a string](DSA/reversewordsinsentences.py) · [Defang an IP address](defangipaddr.py) · [Remove digit to maximize a number](DSA/removedigit.py)
+
+**Searching and sorting** — [Linear search](DSA/searching/linear_search.py) · [Binary search](DSA/searching/binarysearch.py) · [First and last position in sorted array](DSA/searchrange.py) · [Search a 2D matrix](DSA/searching/searchinmatrixoftwodimension.py) · [Koko eating bananas](DSA/searching/koko.py) · [Bubble sort](DSA/sorting/bubblesort.py) · [Insertion sort](DSA/sorting/insertion_sort.py) · [Selection sort](DSA/sorting/selectionsort.py) · [Merge sorted array](DSA/sorting/merge2sortedarray.py)
+
+**Math and dynamic programming** — [Fibonacci](DSA/fibbonacci.py) · [Tribonacci](DSA/tribonacci.py) · [Maximum in generated array](DSA/getmaxgenerated.py) · [Power of two](DSA/powerof2.py) · [Power of three](DSA/powerof3.py) · [Pow(x, n)](DSA/xtothepowern.py) · [Count digits that divide a number](DSA/countdigits.py)
+
+**[Linked lists](DSA/LINKEDLIST/)** — [Add two numbers](DSA/LINKEDLIST/leetcode2.py) · [Remove nth node from end](DSA/LINKEDLIST/leetcode19.py) · [Remove nth node from end (optimal)](DSA/LINKEDLIST/leetcode19optimal.py) · [Rotate list](DSA/LINKEDLIST/leetcode61) · [Remove duplicates from sorted list](DSA/LINKEDLIST/leetcode83.py) · [Detect a cycle](DSA/LINKEDLIST/leetcode141.py) · [Find the start of a cycle](DSA/LINKEDLIST/leetcode142.py) · [Reverse linked list](DSA/LINKEDLIST/leetcode206.py) · [Delete the middle node](DSA/LINKEDLIST/leetcode2095.py) · [Middle of the linked list](DSA/LINKEDLIST/leetcode876.py)
+
+**[Stacks](DSA/stack/)** — [Array-based stack](DSA/stack/basics.py) · [Linked-list-based stack](DSA/stack/basics1.py) · [Balanced parentheses](DSA/stack/valid_paranthesis.py)
+</details>
