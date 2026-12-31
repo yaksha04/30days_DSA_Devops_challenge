@@ -112,3 +112,17 @@ PY
 The [linked list solutions](DSA/LINKEDLIST/) also need a `ListNode` definition, shown as a comment at the top of those files. [DSA/LINKEDLIST/leetcode61](DSA/LINKEDLIST/leetcode61) is a Python file without an extension.
 
 The DevOps section contains Markdown notes. Bash, Docker, Terraform, and other tool commands appear as examples inside those notes.
+
+## Topics covered
+
+- **DSA:** In-place array operations, two pointers, hash maps and sets, sliding windows, binary search, sorting, recursion, dynamic programming, linked lists, and stacks.
+- **Delivery:** Linux and Bash, Git workflows, CI/CD pipelines, deployment strategies, and GitOps.
+- **Infrastructure:** Containers, Kubernetes, Terraform, Ansible, and AWS services.
+- **Reliability:** Networking, monitoring, DORA metrics, service level objectives, and fault-tolerant cloud design.
+
+---
+
+<p align="center">
+  <a href="https://github.com/yaksha04">Yaksha on GitHub</a> ·
+  <a href="https://www.youtube.com/@beyondcloudwithYaksha">Beyond Cloud with Yaksha on YouTube</a>
+</p>
