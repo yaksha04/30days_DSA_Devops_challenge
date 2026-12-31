@@ -49,3 +49,15 @@ The material here was added between April and August 2026. The files are organiz
 
 **[Stacks](DSA/stack/)** — [Array-based stack](DSA/stack/basics.py) · [Linked-list-based stack](DSA/stack/basics1.py) · [Balanced parentheses](DSA/stack/valid_paranthesis.py)
 </details>
+
+## DevOps and cloud
+
+| Topic | Notes |
+| --- | --- |
+| **Linux, Bash and Git** | [Linux commands](devops/linux1.md) · [Processes and signals](devops/linux_advance_2.md) · [Bash basics](devops/bashscript.md) · [Advanced Bash](devops/bashscript2.md) · [Git basics](devops/git_revision.md) · [Branching strategies](devops/git_branched.md) · [Merging and rebasing](devops/git_merge.md) · [Advanced Git](devops/advance_git.md) · [Git hooks, bisect and reflog](devops/git_advance.md) |
+| **CI/CD and GitOps** | [CI/CD fundamentals](devops/cicd.md) · [Deployment and rollback strategies](devops/CICD_Advance.md) · [GitHub Actions](devops/github_actions.md) · [Jenkins and GitHub Actions](devops/jenkins_github_actions.md) · [Argo CD](devops/ArgoCD.md) |
+| **Containers and Kubernetes** | [Docker](devops/docker.md) · [Advanced Docker](devops/docker_advance.md) · [Docker Compose and microservices](devops/docker_depth.md) · [Kubernetes](devops/kubernetes.md) · [Helm](devops/Helm.md) · [Amazon ECS and EKS](devops/ecs_eks.md) |
+| **Infrastructure as code** | [Terraform fundamentals](devops/terraform.md) · [Terraform state and modules](devops/terraform_advance.md) · [Advanced Terraform techniques](devops/advance_in_terraform.md) · [Ansible](devops/ansible.md) · [AWS CloudFormation](aws_cloud_formation.md) |
+| **Cloud and networking** | [Amazon S3](S3.md) · [AWS Lambda](devops/lambda.md) · [Networking for DevOps](devops/networking_for_devops.md) · [NGINX](devops/NGINX.md) · [Cloud availability and fault tolerance](devops/security_cloud.md) |
+| **Monitoring and reliability** | [Amazon CloudWatch](devops/cloud_watch.md) · [DORA metrics](devops/DORA_metrics.md) · [SLA, SLO and alerting](devops/slo+sli+sla.md) · [Benchmarking](devops/Benchmarking.md) |
+| **Interview preparation** | [Vagrant and Docker](devops/interview_ques.md) · [Linux and Git](devops/interview_questions_prep1.md) |
